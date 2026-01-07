@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <!-- ...existing code... -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="home.css">
+    <title>Website Wisata Maluku</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav>
+     <div class="layar-dalam">
+       <div class="logo">
+         <a href=""><img src="travel-1.png" class="color"/></a>
+       </div>
+       <div class="menu">
+         <a href="#" class="tombol-menu" role="button" aria-label="Toggle menu" aria-expanded="false">
+           <span class="garis"></span>
+           <span class="garis"></span>
+           <span class="garis"></span>
+         </a>
+        <div class="navmenu"> 
+         <ul>
+           <li><a href="#home">Home</a></li>
+           <li><a href="#destination">Destination</a></li>
+           <li><a href="#suggestion">Suggestion</a></li>
+           <li><a href="#information">Information</a></li>
+         </ul>
+        </div> 
+       </div>
+     </div>
+   </nav>
+   <div class="layar-penuh">
+     <header id="home">
+       <div class="overlay"></div>
+       <video autoplay muted loop>
+         <source src="video.mp4" type="video/mp4">
+        </video>
+        <div class="intro">
+          <h3>WISATA MALUKU</h3>
+          <p>
+            Maluku adalah provinsi kepulauan di Indonesia bagian timur yang 
+                dikenal memiliki banyak destinasi wisata yang menakjubkan. 
+                Salah satu yang terkenal adalah Pantai Ngurbloat, dengan garis pantai 
+                yang panjang dan pasirnya yang diakui sebagai salah satu yang terhalus 
+                di dunia. Selain itu, masih banyak lagi keindahan alam lainnya 
+                yang menjadikan Maluku sebagai salah satu surga wisata di Indonesia.
+          </p>
+        </div>
+     </header>
+      <main>
+        <section id="destination">
+          <div class="container">
+            <div class="slide">
+              <div class="item" style="background-image: url('bandaneira.jpg'); background-size: cover; background-position: center;">
+                <div class="content">
+                  <div class="name">BENTENG BELGICA</div>
+                  <div class="des">Rumah bagi keanekaragaman hayati di Kepulauan Banda.</div>
+                  <a href="destination/bentengbelgica.html" class="explore-btn">Explore Now</a>
+                </div>
+              </div>
+              <div class="item" style="background-image: url('pantaora.jpg'); background-size: cover; background-position: center;">
+                <div class="content">
+                  <div class="name">Pantai Ora</div>
+                  <div class="des"><i>Surga Tropis Tersembunyi di Timur Indonesia</i></div>
+                  <a href="destination/pantaiora.html" class="explore-btn">Explore Now</a>
+                </div>
+              </div>
+                <div class="item" style="background-image: url('tamannasional.jpg'); background-size:cover; background-position: center;">
+                <div class="content">
+                  <div class="name">Taman Nasional Manusela</div>
+                  <div class="des"><i>Manusela Lestari, Alam Abadi.</i></div>
+                  <a href="destination/tamannasionalmanusela.html" class="explore-btn">Explore Now</a>
+                </div>
+              </div>
+                <div class="item" style="background-image: url('pantaingurbloat.jpg'); background-size:cover; background-position: center;">
+                <div class="content">
+                  <div class="name">Pantai Ngurbloat</div>
+                  <div class="des"><i>Ngurbloat, Harmoni Pasir, Laut, dan Senja.</i></div>
+                  <a href="destination/pantaingurbloat.html" class="explore-btn">Explore Now</a>
+                </div>
+              </div>
+                <div class="item" style="background-image: url('pantaingurtafur.jpg'); background-size:cover; background-position: center;">
+                <div class="content">
+                  <div class="name">Pantai Ngurtafur</div>
+                  <div class="des"><i>Pasir di Atas Laut</i></div>
+                  <a href="destination/pantaingurtafur.html" class="explore-btn">Explore Now</a>
+                </div>
+              </div>
+                <div class="item" style="background-image: url('patungmartha.jpg'); background-size:cover; background-position: center;">
+                <div class="content">
+                  <div class="name">Patung Martha Christina Tiahahu</div>
+                  <div class="des"><i>Keberanian Tak Mengenal Usia Dari Maluku, Untuk Indonesia</i></div>
+                  <a href="destination/patungmartha.html" class="explore-btn">Explore Now</a>
+                </div>
+            </div>
+          </div>
+          </div>
+            <div class="button">
+              <button class="prev"><i class="fa-solid fa-arrow-left"></i></button>
+              <button class="next"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+          </div>
+        </section>
+      </main>
+      <section class="suggestion" id="suggestion">
+        <div class="container2">
+          <form action="" class="suggestion-left">
+              <div class="suggestion-left-title">
+                <h2>Your Suggestion</h2>
+                <hr>
+              </div>
+              <input type="text" name="name" placeholder="Your Name" class="contact-inputs" required>
+              <input type="email" name="email" placeholder="Your Email" class="contact-inputs" required>
+              <textarea name="message" placeholder="Your Message" class="contact-inputs" required></textarea>
+              <button type="submit">Submit<i class="fa-solid fa-arrow-right"></i></button>
+          </form>
+          <div class="suggestion-right">
+            <img src="suggestion.png" alt="">
+          </div>
+        </div>
+      </section>
+      <hr>
+      <footer class="footer" id="information">
+        <div class="container-box1">
+
+          <div class="location">
+            <i class="fa-solid fa-location-dot"></i>
+            <p><span>Indonesia,</span>Yogyakarta</p>
+          </div>
+  
+          <div class="kontak">
+            <i class="fa-solid fa-phone"></i>
+            <p>+62 812-3456-7890</p>
+          </div>
+  
+          <div class="email">
+            <i class="fa-solid fa-envelope"></i>
+            <p>Solid@email</p>
+          </div>
+        </div>
+      <div class="container-box2">
+        <h2>About</h2>
+        <p>Website wisata Maluku ini dibuat <br>untuk memberikan informasi tentang <br>destinasi wisata yang ada di Maluku.</p>
+      </div>
+      </footer>
+  <script src="script.js"></script>
+</body>
+</html>
